@@ -1,0 +1,24 @@
+# MATLAB
+*.asv
+*.m~
+slprj/
+
+# Data — never commit participant recordings or derived data
+*.asc
+*.edf
+*.mat
+*.csv
+*.xls
+*.xlsx
+*.txt
+!docs/*.txt
+
+# Outputs
+*.jpg
+*.png
+*.fig
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
